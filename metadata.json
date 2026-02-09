@@ -1,0 +1,5 @@
+{
+  "name": "Veritas AI: Self-Correcting Agent",
+  "description": "An AI agent that generates answers with a built-in self-correction loop, providing confidence scores and evidence citations to eliminate hallucinations.",
+  "requestFramePermissions": []
+}
